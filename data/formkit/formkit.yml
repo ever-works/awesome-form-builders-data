@@ -1,0 +1,11 @@
+name: "FormKit"
+description: "FormKit is an open-source form framework for Vue.js that handles form creation, validation, and submission. It is for frontend developers building forms in Vue applications. The core library is open source with paid pro features."
+source_url: "https://formkit.com/"
+category: "Open-Source Forms"
+tags:
+  - "open-source"
+  - "api"
+  - "vue-js"
+icon_url: "https://icons.duckduckgo.com/ip3/formkit.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://formkit.com/>\n- Repository: <https://github.com/formkit/formkit>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 08:40"

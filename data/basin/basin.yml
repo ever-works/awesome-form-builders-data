@@ -1,0 +1,11 @@
+name: "Basin"
+description: "Basin is a form backend for developers that captures form submissions and sends notifications or webhooks. It targets designers and developers building static sites who need form handling without a backend. It offers a free plan and paid tiers."
+source_url: "https://usebasin.com/"
+category: "Form Backends for Developers"
+tags:
+  - "freemium"
+  - "api"
+  - "form-backend"
+icon_url: "https://icons.duckduckgo.com/ip3/usebasin.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://usebasin.com/>\n"
+updated_at: "2026-11-21 08:40"

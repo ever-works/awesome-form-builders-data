@@ -1,0 +1,34 @@
+- id: freemium
+  name: "Freemium"
+- id: api
+  name: "API"
+- id: ai-powered
+  name: "AI-Powered"
+- id: enterprise
+  name: "Enterprise"
+- id: free-plan
+  name: "Free Plan"
+- id: payment-forms
+  name: "Payment Forms"
+- id: free
+  name: "Free"
+- id: google-workspace
+  name: "Google Workspace"
+- id: paid
+  name: "Paid"
+- id: microsoft-365
+  name: "Microsoft 365"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: developer-tools
+  name: "Developer Tools"
+- id: vue-js
+  name: "Vue.js"
+- id: form-backend
+  name: "Form Backend"
+- id: conversational-forms
+  name: "Conversational Forms"
+- id: wordpress
+  name: "WordPress"

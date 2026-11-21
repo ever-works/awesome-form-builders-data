@@ -1,0 +1,12 @@
+name: "Typeform"
+description: "Typeform is an online form and survey builder known for its conversational, one-question-at-a-time interface. It serves marketers, educators, and businesses collecting leads or feedback. Pricing is freemium with paid tiers for advanced features."
+source_url: "https://www.typeform.com/"
+category: "Online Form Builders"
+tags:
+  - "freemium"
+  - "api"
+  - "ai-powered"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.typeform.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.typeform.com/>\n"
+updated_at: "2026-11-21 08:40"

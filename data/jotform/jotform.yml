@@ -1,0 +1,12 @@
+name: "Jotform"
+description: "Jotform is a comprehensive online form builder with a drag-and-drop editor, templates, and payment integrations. It serves businesses of all sizes for lead generation, registrations, and orders. It offers a free tier and paid plans based on submissions and storage."
+source_url: "https://www.jotform.com/"
+category: "Online Form Builders"
+tags:
+  - "freemium"
+  - "api"
+  - "payment-forms"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jotform.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.jotform.com/>\n"
+updated_at: "2026-11-21 08:40"

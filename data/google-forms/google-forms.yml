@@ -1,0 +1,11 @@
+name: "Google Forms"
+description: "Google Forms is a free survey and form tool integrated with Google Workspace. It is for individuals and organizations creating quizzes, RSVPs, and basic data collection forms. Responses are automatically collected in Google Sheets."
+source_url: "https://forms.google.com/"
+category: "Online Form Builders"
+tags:
+  - "free"
+  - "api"
+  - "google-workspace"
+icon_url: "https://icons.duckduckgo.com/ip3/forms.google.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://forms.google.com/>\n"
+updated_at: "2026-11-21 08:40"

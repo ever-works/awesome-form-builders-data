@@ -1,0 +1,12 @@
+name: "LimeSurvey"
+description: "LimeSurvey is a self-hosted, open-source survey tool for creating complex questionnaires and polls. It is for researchers and organizations needing full data ownership and advanced survey logic. The community edition is free and open source."
+source_url: "https://www.limesurvey.org/"
+category: "Open-Source Forms"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "enterprise"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.limesurvey.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.limesurvey.org/>\n- Repository: <https://github.com/LimeSurvey/LimeSurvey>\n\nLicense: GPL-2.0.\n"
+updated_at: "2026-11-21 08:40"

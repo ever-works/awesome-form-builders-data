@@ -1,0 +1,11 @@
+name: "123FormBuilder"
+description: "123FormBuilder is an online form builder with payment collection, conditional logic, and integrations for CRM and cloud storage. It is for businesses creating order forms, registrations, and online payments. A free plan is available with paid upgrades."
+source_url: "https://www.123formbuilder.com/"
+category: "Payment & Order Forms"
+tags:
+  - "freemium"
+  - "payment-forms"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.123formbuilder.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.123formbuilder.com/>\n"
+updated_at: "2026-11-21 08:40"

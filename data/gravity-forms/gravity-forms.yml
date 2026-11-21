@@ -1,0 +1,12 @@
+name: "Gravity Forms"
+description: "Gravity Forms is a premium WordPress plugin for building advanced forms with conditional logic, file uploads, and payment integrations. It is for WordPress site owners needing contact forms, surveys, and order forms. A paid license is required; no free version."
+source_url: "https://www.gravityforms.com/"
+category: "WordPress Form Plugins"
+tags:
+  - "paid"
+  - "wordpress"
+  - "payment-forms"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.gravityforms.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.gravityforms.com/>\n"
+updated_at: "2026-11-21 08:40"

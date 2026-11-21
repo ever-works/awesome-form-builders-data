@@ -1,0 +1,11 @@
+name: "Getform"
+description: "Getform is a form backend service that receives form submissions and integrates with tools like Slack, Mailchimp, and Zapier. It is for developers and marketers using static site generators or frontend-only stacks. It includes a free plan and paid options."
+source_url: "https://getform.io/"
+category: "Form Backends for Developers"
+tags:
+  - "freemium"
+  - "api"
+  - "form-backend"
+icon_url: "https://icons.duckduckgo.com/ip3/getform.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://getform.io/>\n"
+updated_at: "2026-11-21 08:40"

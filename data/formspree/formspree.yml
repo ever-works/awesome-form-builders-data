@@ -1,0 +1,11 @@
+name: "Formspree"
+description: "Formspree is a form backend service that accepts HTML form submissions without requiring server-side code. It is for frontend developers and designers needing simple form handling and email notifications. A free tier is available with paid plans for higher volumes."
+source_url: "https://formspree.io/"
+category: "Form Backends for Developers"
+tags:
+  - "freemium"
+  - "api"
+  - "form-backend"
+icon_url: "https://icons.duckduckgo.com/ip3/formspree.io.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://formspree.io/>\n"
+updated_at: "2026-11-21 08:40"

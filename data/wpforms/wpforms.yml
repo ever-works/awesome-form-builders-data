@@ -1,0 +1,11 @@
+name: "WPForms"
+description: "WPForms is a WordPress contact form plugin with a drag-and-drop builder and pre-built templates. It is for WordPress users creating contact, subscription, and payment forms. A free version is available in the WordPress repository with paid Pro plans."
+source_url: "https://wpforms.com/"
+category: "WordPress Form Plugins"
+tags:
+  - "freemium"
+  - "wordpress"
+  - "payment-forms"
+icon_url: "https://icons.duckduckgo.com/ip3/wpforms.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://wpforms.com/>\n"
+updated_at: "2026-11-21 08:40"

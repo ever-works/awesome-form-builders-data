@@ -1,0 +1,12 @@
+name: "Form.io"
+description: "Form.io is an open-source form and data management platform with an API-first approach. It is for developers building forms, portals, and data-driven applications with self-hosting options. Community and enterprise editions are available."
+source_url: "https://www.form.io/"
+category: "Form Backends for Developers"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+  - "enterprise"
+icon_url: "https://icons.duckduckgo.com/ip3/www.form.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.form.io/>\n- Repository: <https://github.com/formio/formio>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 08:40"

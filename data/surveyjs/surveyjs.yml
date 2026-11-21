@@ -1,0 +1,11 @@
+name: "SurveyJS"
+description: "SurveyJS is a set of open-source JavaScript libraries for embedding dynamic surveys and forms into web applications. It is for developers who need to build custom form interfaces with full control over rendering and data. Core libraries are open source; commercial tools are also available."
+source_url: "https://surveyjs.io/"
+category: "Open-Source Forms"
+tags:
+  - "open-source"
+  - "api"
+  - "developer-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/surveyjs.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://surveyjs.io/>\n- Repository: <https://github.com/surveyjs/survey-library>\n\nLicense: MIT.\n"
+updated_at: "2026-11-21 08:40"

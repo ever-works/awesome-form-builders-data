@@ -1,0 +1,11 @@
+name: "Microsoft Forms"
+description: "Microsoft Forms is a survey and quiz tool included with Microsoft 365 and available free for personal Microsoft accounts. It is for education and enterprise users collecting feedback within the Microsoft ecosystem. Responses integrate with Excel and Teams."
+source_url: "https://forms.office.com/"
+category: "Online Form Builders"
+tags:
+  - "free"
+  - "enterprise"
+  - "microsoft-365"
+icon_url: "https://icons.duckduckgo.com/ip3/forms.office.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://forms.office.com/>\n"
+updated_at: "2026-11-21 08:40"
