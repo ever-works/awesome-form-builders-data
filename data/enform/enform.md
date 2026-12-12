@@ -16,4 +16,4 @@ Free to start, paid plans available.
 
 ## Links
 
-- Website: <https://enform.co/?ref=form-builders-everworks>
+- Website: <https://enform.co/>
