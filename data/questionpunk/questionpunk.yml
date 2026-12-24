@@ -1,0 +1,13 @@
+name: "QuestionPunk"
+description: "Survey builder with AI interviews: after an answer, the AI can ask follow-up questions by text or voice. Surveys can be shared as a link, embed, popup or QR code, and results can be read as reports or exported. A free plan is available."
+source_url: "https://www.questionpunk.com/"
+category: "Conversational Forms"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "conversational-forms"
+  - "ai-powered"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/questionpunk.com.ico"
+markdown: "## Pricing\n\nFreemium. The free plan includes unlimited surveys and responses, plus monthly AI credits. Voice interviews, premium AI models, AI persona tests and AI analysis use AI credits.\n\n## Links\n\n- Website: <https://www.questionpunk.com/>\n- Pricing: <https://www.questionpunk.com/pricing>\n- API: <https://www.questionpunk.com/developers>\n"
+updated_at: "2026-12-23 21:01"
