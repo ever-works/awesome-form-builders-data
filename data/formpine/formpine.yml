@@ -1,0 +1,10 @@
+name: "FormPine"
+description: "FormPine is a hosted form builder that drafts editable forms from a prompt or a pasted question list. It supports file uploads, conditional logic, public links, QR codes and CSV export, with no limit on responses."
+source_url: "https://formpine.com/"
+category: "Online Form Builders"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/formpine.com.ico"
+markdown: "## Pricing\n\nFreemium. The free plan allows 5 published forms, 10 AI actions a month and 100 MB of file storage, with a FormPine badge on forms.\n\n## Links\n\n- Website: <https://formpine.com/>\n- Pricing: <https://formpine.com/pricing/>\n"
+updated_at: "2027-01-01 09:30"
